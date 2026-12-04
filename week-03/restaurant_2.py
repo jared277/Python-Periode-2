@@ -30,7 +30,7 @@ def doe_bestelling():
         print("Dit gerecht staat niet op het menu.")
 
 
-print("Welkom bij Restaurant JouwNaam!")
+print("Welkom bij jareds pizzaria!")
 
 while True:
     print("\n----- HOOFDMENU -----")

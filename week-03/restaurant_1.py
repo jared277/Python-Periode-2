@@ -19,7 +19,7 @@ def doe_bestelling():
 
     if bestelling in menu:
         print(f"{bestelling} wordt besteld.")
-        print(f"Prijs: €{menu[bestelling]:.2f}")
+        print(f"Prijs: €{menu[bestelling]}")
     else:
         print("Dit gerecht staat niet op het menu.")
 
