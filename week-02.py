@@ -57,7 +57,7 @@ while in_store:
     show_menu()
 
     antwoord = input("what would u like to do? ")
-
+    
     if antwoord == "buy sword":
         if can_buy(player_gold, 50):
             player_gold = buy_item(player_gold, inventory, "sword", 50)
