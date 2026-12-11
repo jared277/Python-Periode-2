@@ -4,13 +4,16 @@ while True:
 
     match nummer:
         case "1":
-            input ("wie hebben zich laatst aangemeld?")
-            
+           namen = input ("wie hebben zich laatst aangemeld?")
+           for naam in namen.split(","):
+             namen.add(naam.strip())
+
 
         case "2":
              aanmeldingen = ['jared', 'jens', 'eve', 'adam']
              for aanmeldingen in aanmeldingen:
                 print(f"{aanmeldingen} is aangemeld")
+            
 
 
                 
