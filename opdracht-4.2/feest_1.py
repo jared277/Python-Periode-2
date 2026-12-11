@@ -1,4 +1,4 @@
-aanmeldingen = ['jared', 'jens', 'eve', 'adam']
+aanmeldingen = {'jared', 'jens', 'eve', 'adam'}
 playlist = [
     ("S3RL", "Pretty Rave Girl"),
     ("Da Tweekaz", "Jägermeister")
@@ -25,7 +25,7 @@ while True:
         case "1":
            naam = input ("wie hebben zich laatst aangemeld?")
            for namen in naam.split (","):
-               aanmeldingen.append(namen)
+               aanmeldingen.add(namen)
 
 
         case "2":
